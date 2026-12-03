@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aymen-ahmed1.vercel.app/sitemap.xml
+Sitemap: https://aymen.is-a.dev/sitemap.xml
